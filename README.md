@@ -27,8 +27,8 @@ Gosto de entender como as coisas funcionam por dentro. Por isso transformo cada 
 ```python
 diogo = {
     "agora": "Dev Jr Back-end na Porto Seguro",
-    "estudando": ["Spring Boot", "Docker", "inteligência artificial"],
-    "fora do código": ["xadrez (Ruy Lopez)", "livros", "academia"],
+    "estudando": ["Spring Boot", "Docker", "IA"],
+    "fora do código": ["xadrez", "livros", "academia"],
     "lema": "um commit por vez",
 }
 ```

@@ -38,7 +38,7 @@ diogo = {
 | Projeto | O que é | Feito com |
 |---|---|---|
 | **[Correio das Águas](https://correio-das-aguas.vercel.app/)** | Plataforma offline-first que leva pedidos de comunidades ribeirinhas até ONGs parceiras pelas viagens de barco que já existem. [Site](https://correio-das-aguas.vercel.app/) · [GitHub](https://github.com/GS-SegundoSemestre) | React, Python, edge computing |
-| **Hygge Clinic** | Sistema para uma clínica odontológica de verdade: agendamento on-line, área do paciente e login em dois fatores. *Em breve no ar.* | Python, Django, PostgreSQL, Docker |
+| **Hygge Clinic** | Sistema para uma clínica odontológica de verdade: agendamento on-line, área do paciente e login em dois fatores. *Em breve no ar.* | React, Python, Django, PostgreSQL, Docker |
 | **[Policy API](https://github.com/diogo-bittar/policy-api)** | API REST para gerenciar apólices de seguro. *Em desenvolvimento.* | Java, Spring Boot, Docker |
 | **[Fly-Space](https://github.com/Commmits-e-Devs/GSPY1-Primeiro-semestre)** | Simulação de prevenção de colisões orbitais, meu primeiro projeto em grupo na FIAP. | Python |
 

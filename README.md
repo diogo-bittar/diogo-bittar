@@ -1,33 +1,53 @@
-# Hi, I'm Diogo <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
+<p align="center">
+  <a href="https://dbittar-portfolio.vercel.app">
+    <img src="./assets/banner.svg" alt="Diogo Bittar, desenvolvedor back-end júnior" width="100%" />
+  </a>
+</p>
 
-> Building things to learn things.
+<p align="center">
+  <a href="https://dbittar-portfolio.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=22&duration=3200&pause=900&color=7CB4FF&center=true&vCenter=true&width=620&lines=Dev+Jr+Back-end+na+Porto+Seguro;Engenharia+de+Software+na+FIAP;Java%2C+Python+e+muito+caf%C3%A9;Um+commit+por+vez." alt="Dev Jr Back-end na Porto Seguro. Engenharia de Software na FIAP." />
+  </a>
+</p>
 
-Software Engineering student at FIAP, focused on Back-End development.
-
----
-
-## About me
-
-I'm studying Software Engineering and building real projects to sharpen my logic and coding skills.
-I believe the best way to learn is by doing, so I turn every concept into code.
-
----
-
-## Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,docker,git,html,css&perline=6" />
+<p align="center">
+  <a href="https://dbittar-portfolio.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-dbittar--portfolio-1f4fe0?style=for-the-badge&labelColor=070d1c" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/diogo-bittar-pedro-8029a1352/"><img src="https://img.shields.io/badge/LinkedIn-Diogo%20Bittar-1f4fe0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070d1c" alt="LinkedIn" /></a>
+  <a href="mailto:bittard58@gmail.com"><img src="https://img.shields.io/badge/e--mail-bittard58-1f4fe0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070d1c" alt="E-mail" /></a>
 </p>
 
 ---
 
-## Connect with me
+### Oi, eu sou o Diogo
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/diogo-bittar-pedro-8029a1352/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bittard58@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
+Sou **desenvolvedor back-end júnior** na **Porto Seguro**, contratado pela ACT Digital, no squad Full Stack da Coordenação de TI – Produção Comercial. Também estudo **Engenharia de Software na FIAP** (formatura prevista para 2029).
+
+Gosto de entender como as coisas funcionam por dentro. Por isso transformo cada conceito que estudo em projeto.
+
+```python
+diogo = {
+    "agora": "Dev Jr Back-end na Porto Seguro",
+    "estudando": ["Spring Boot", "Docker", "inteligência artificial"],
+    "fora do código": ["xadrez (Ruy Lopez)", "livros", "academia"],
+    "lema": "um commit por vez",
+}
+```
+
+### Projetos em destaque
+
+| Projeto | O que é | Feito com |
+|---|---|---|
+| **[Correio das Águas](https://correio-das-aguas.vercel.app/)** | Plataforma offline-first que leva pedidos de comunidades ribeirinhas até ONGs parceiras pelas viagens de barco que já existem. [Site](https://correio-das-aguas.vercel.app/) · [GitHub](https://github.com/GS-SegundoSemestre) | React, Python, edge computing |
+| **Hygge Clinic** | Sistema para uma clínica odontológica de verdade: agendamento on-line, área do paciente e login em dois fatores. *Em breve no ar.* | Python, Docker |
+| **[Policy API](https://github.com/diogo-bittar/policy-api)** | API REST para gerenciar apólices de seguro. *Em desenvolvimento.* | Java, Spring Boot, Docker |
+| **[Fly-Space](https://github.com/Commmits-e-Devs/GSPY1-Primeiro-semestre)** | Simulação de prevenção de colisões orbitais, meu primeiro projeto em grupo na FIAP. | Python |
+
+### Ferramentas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,react,js,html,css,docker,git,github&theme=dark" alt="Java, Spring, Python, React, JavaScript, HTML, CSS, Docker, Git, GitHub" />
+</p>
+
+<p align="center">
+  <sub>Quer ver tudo isso com animações e pop-ups? <a href="https://dbittar-portfolio.vercel.app">Abre o portfólio</a>.</sub>
 </p>

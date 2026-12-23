@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://dbittar-portfolio.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=22&duration=3200&pause=900&color=7CB4FF&center=true&vCenter=true&width=620&lines=Dev+Jr+Back-end+na+Porto+Seguro;Engenharia+de+Software+na+FIAP;Java%2C+Python+e+muito+caf%C3%A9;Um+commit+por+vez." alt="Dev Jr Back-end na Porto Seguro. Engenharia de Software na FIAP." />
+    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=22&duration=3200&pause=900&color=7CB4FF&center=true&vCenter=true&width=620&lines=Dev+Jr+Back-end;Engenharia+de+Software+na+FIAP;Java%2C+Python+e+muito+caf%C3%A9;Um+commit+por+vez." alt="Dev Jr Back-end. Engenharia de Software na FIAP." />
   </a>
 </p>
 
@@ -20,13 +20,13 @@
 
 ### Oi, eu sou o Diogo
 
-Sou **desenvolvedor back-end júnior** na **Porto Seguro**, contratado pela ACT Digital, no squad Full Stack da Coordenação de TI – Produção Comercial. Também estudo **Engenharia de Software na FIAP** (formatura prevista para 2029).
+Sou **desenvolvedor back-end júnior**, aberto a oportunidades, e estudo **Engenharia de Software na FIAP** (formatura prevista para 2029). Minha última experiência foi pela ACT Digital, alocado no time da **Porto Seguro**, no squad Full Stack da Coordenação de TI – Produção Comercial.
 
 Gosto de entender como as coisas funcionam por dentro. Por isso transformo cada conceito que estudo em projeto.
 
 ```python
 diogo = {
-    "agora": "Dev Jr Back-end na Porto Seguro",
+    "agora": "Dev Jr Back-end, aberto a oportunidades",
     "estudando": ["Spring Boot", "Docker", "IA"],
     "fora do código": ["xadrez", "livros", "academia"],
     "lema": "um commit por vez",

@@ -1,19 +1,20 @@
 <p align="center">
   <a href="https://dbittar-portfolio.vercel.app">
-    <img src="./assets/banner.svg" alt="Diogo Bittar, desenvolvedor back-end júnior" width="100%" />
+    <img src="./assets/banner-cobalto.png" alt="Oi, eu sou o Diogo. Desenvolvo ideias em código." width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://dbittar-portfolio.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=22&duration=3200&pause=900&color=7CB4FF&center=true&vCenter=true&width=620&lines=Dev+Jr+Back-end;Engenharia+de+Software+na+FIAP;Java%2C+Python+e+muito+caf%C3%A9;Um+commit+por+vez." alt="Dev Jr Back-end. Engenharia de Software na FIAP." />
+    <img src="https://readme-typing-svg.demolab.com?font=Archivo&weight=700&size=22&duration=3200&pause=900&color=3F78FF&center=true&vCenter=true&width=620&lines=Dev+Jr+Back-end;Engenharia+de+Software+na+FIAP;Java%2C+Python+e+muito+caf%C3%A9;Um+commit+por+vez." alt="Dev Jr Back-end. Engenharia de Software na FIAP." />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://dbittar-portfolio.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-dbittar--portfolio-1f4fe0?style=for-the-badge&labelColor=070d1c" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/diogo-bittar-pedro-8029a1352/"><img src="https://img.shields.io/badge/LinkedIn-Diogo%20Bittar-1f4fe0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=070d1c" alt="LinkedIn" /></a>
-  <a href="mailto:bittard58@gmail.com"><img src="https://img.shields.io/badge/e--mail-bittard58-1f4fe0?style=for-the-badge&logo=gmail&logoColor=white&labelColor=070d1c" alt="E-mail" /></a>
+  <a href="https://dbittar-portfolio.vercel.app"><img src="https://img.shields.io/badge/portf%C3%B3lio-dbittar--portfolio-1f45e6?style=for-the-badge&labelColor=0a1a80" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/diogo-bittar-pedro-8029a1352/"><img src="https://img.shields.io/badge/LinkedIn-Diogo%20Bittar-1f45e6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1a80" alt="LinkedIn" /></a>
+  <a href="https://dbittar-portfolio.vercel.app/curriculo-diogo-bittar.pdf"><img src="https://img.shields.io/badge/curr%C3%ADculo-PDF-1f45e6?style=for-the-badge&labelColor=0a1a80" alt="Currículo em PDF" /></a>
+  <a href="mailto:bittard58@gmail.com"><img src="https://img.shields.io/badge/e--mail-bittard58-1f45e6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1a80" alt="E-mail" /></a>
 </p>
 
 ---
@@ -37,7 +38,7 @@ diogo = {
 
 | Projeto | O que é | Feito com |
 |---|---|---|
-| **[Halterango](https://halterango-app.vercel.app/)** | App gratuito de treino e calorias para usar com os amigos: instala pelo navegador, funciona sem internet e avisa quando você bate um recorde. *Beta aberto.* [Site](https://halterango-app.vercel.app/) · [App](https://halterango.vercel.app/) | React, Node.js, PostgreSQL, PWA |
+| **[Halterango](https://halterango-app.vercel.app/)** | App gratuito de treino e calorias, criado por mim: instala pelo navegador, funciona sem internet e avisa quando você bate um recorde. *Beta aberto.* [Site](https://halterango-app.vercel.app/) · [App](https://halterango.vercel.app/) | React, Node.js, PostgreSQL, PWA |
 | **[Correio das Águas](https://correio-das-aguas.vercel.app/)** | Plataforma offline-first que leva pedidos de comunidades ribeirinhas até ONGs parceiras pelas viagens de barco que já existem. [Site](https://correio-das-aguas.vercel.app/) · [GitHub](https://github.com/GS-SegundoSemestre) | React, Python, edge computing |
 | **Hygge Clinic** | Sistema para uma clínica odontológica de verdade: agendamento on-line, área do paciente e login em dois fatores. *Em breve no ar.* | Python, Django, PostgreSQL, JavaScript, Docker |
 | **[Policy API](https://github.com/diogo-bittar/policy-api)** | API REST para gerenciar apólices de seguro. *Em desenvolvimento.* | Java, Spring Boot, Docker |

@@ -37,6 +37,7 @@ diogo = {
 
 | Projeto | O que é | Feito com |
 |---|---|---|
+| **[Halterango](https://halterango-app.vercel.app/)** | App gratuito de treino e calorias para usar com os amigos: instala pelo navegador, funciona sem internet e avisa quando você bate um recorde. *Beta aberto.* [Site](https://halterango-app.vercel.app/) · [App](https://halterango.vercel.app/) | React, Node.js, PostgreSQL, PWA |
 | **[Correio das Águas](https://correio-das-aguas.vercel.app/)** | Plataforma offline-first que leva pedidos de comunidades ribeirinhas até ONGs parceiras pelas viagens de barco que já existem. [Site](https://correio-das-aguas.vercel.app/) · [GitHub](https://github.com/GS-SegundoSemestre) | React, Python, edge computing |
 | **Hygge Clinic** | Sistema para uma clínica odontológica de verdade: agendamento on-line, área do paciente e login em dois fatores. *Em breve no ar.* | Python, Django, PostgreSQL, JavaScript, Docker |
 | **[Policy API](https://github.com/diogo-bittar/policy-api)** | API REST para gerenciar apólices de seguro. *Em desenvolvimento.* | Java, Spring Boot, Docker |
